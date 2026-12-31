@@ -81,6 +81,10 @@ node --test test/core.test.mjs test/client.test.mjs
 
 The tests run against a fake Cordis context and a React stub, so they need no DSH runtime.
 
+## Acknowledgements
+
+Thread-lifecycle designs are adapted from `dsh-superagent`, a DeepSeek Harness research prototype by the DeepSeek Harness Team (MIT, Copyright (c) 2026 DeepSeek Harness Team; not an official DeepSeek product).
+
 ## License
 
 MIT
